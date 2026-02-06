@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Account | Vaihit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- CREATE ACCOUNT -->
+    <div id="createSection">
+        <h1>🏦 Create Bank Account</h1>
+
+        <input type="text" id="name" placeholder="Account Holder Name">
+        <input type="text" id="accNo" placeholder="Account Number">
+        <button onclick="createAccount()">Create Account</button>
+    </div>
+
+    <!-- ACCOUNT OPERATIONS -->
+    <div id="accountSection" class="hidden">
+        <h1>🏦 Bank Account</h1>
+
+        <p><strong>Name:</strong> <span id="displayName"></span></p>
+        <p><strong>Account No:</strong> <span id="displayAcc"></span></p>
+
+        <div class="balance">
+            Balance: ₹<span id="balance">0</span>
+        </div>
+
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <div class="buttons">
+            <button onclick="deposit()">Deposit</button>
+            <button onclick="withdraw()">Withdraw</button>
+        </div>
+    </div>
+
+    <footer>Built under <strong>Vaihit</strong></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
